@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { HiCode, HiDatabase, HiGlobeAlt, HiHeart, HiExternalLink, HiEye } from 'react-icons/hi';
+import { HiCode, HiDatabase, HiGlobeAlt, HiHeart } from 'react-icons/hi';
 import { projects } from '../data/portfolio';
 
 const Projects: React.FC = () => {

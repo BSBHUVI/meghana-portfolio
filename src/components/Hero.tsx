@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { HiDownload, HiMail, HiPhone, HiLocationMarker, HiBadgeCheck } from 'react-icons/hi';
+import { HiMail, HiLocationMarker, HiBadgeCheck } from 'react-icons/hi';
 import { FaLinkedin } from 'react-icons/fa';
 import { personalInfo } from '../data/portfolio';
 
